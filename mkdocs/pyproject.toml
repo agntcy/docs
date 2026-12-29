@@ -5,7 +5,7 @@ description = "Agntcy documentation"
 readme = "README.md"
 requires-python = ">=3.11.5" # pillow 13 dropped 3.10, and soupsieve>=3 requires 3.11.5; a lower floor forks the lock onto vulnerable pillow 12.x / soupsieve 2.x
 dependencies = [
-    "mkdocs-material==9.8.2",
+    "mkdocs-material==9.8.3",
     "mkdocs-exclude==1.0.2",
     "mkdocs-awesome-pages-plugin==2.10.1",
     "markdown>=3.2",
@@ -16,7 +16,7 @@ dependencies = [
     "pymdown-extensions>=11.0.1,<12",
     "mkdocs-git-revision-date-plugin==0.3.2",
     "mkdocstrings-python==1.19.0",
-    "griffe-pydantic==1.3.2",
+    "griffe-pydantic==1.4.0",
     "griffe==1.15.0",
     "agntcy-acp>=1.5.2", # 1.5.x allows langgraph 0.4+ so we can use langgraph-checkpoint>=3.0
     "agntcy-iomapper>=0.2.3",
